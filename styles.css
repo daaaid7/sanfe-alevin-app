@@ -200,6 +200,7 @@ h1 { margin-bottom: 4px; font-family: "Barlow Condensed", sans-serif; font-size:
 .filter-button.is-active { border-color: #81965e; background: #293320; color: var(--green); }
 .roster-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 11px; }
 .player-card { position: relative; overflow: hidden; min-height: 174px; padding: 14px; border: 1px solid #303630; border-radius: 6px; background: linear-gradient(145deg, #202620, #181c18 70%); }
+.player-card.is-mvp { border-color: #c7a94f; background: linear-gradient(145deg, #3a321d, #211f18 76%); box-shadow: inset 0 0 0 1px #c7a94f35; }
 .player-card::after { position: absolute; right: -21px; bottom: -30px; width: 100px; height: 100px; border: 1px solid #69755726; border-radius: 50%; content: ""; }
 .player-topline { display: flex; align-items: center; justify-content: space-between; color: #8e968a; font-size: 8px; }
 .player-number { color: var(--green); font-family: "Barlow Condensed", sans-serif; font-size: 25px; font-weight: 700; }
@@ -208,6 +209,30 @@ h1 { margin-bottom: 4px; font-family: "Barlow Condensed", sans-serif; font-size:
 .roster-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .player-card h3 { position: relative; z-index: 1; margin: 0 0 3px; font-size: 11px; font-weight: 600; }
 .player-card p { margin: 0; color: #929990; font-size: 9px; }
+.player-card.is-mvp .player-number { color: #f0d576; }
+.mvp-crown { margin-right: 5px; color: #f0d576; font-size: 16px; vertical-align: -1px; }
+.player-games { position: relative; z-index: 1; display: block; margin-top: 7px; color: #b3b9ae; font-size: 8px; }
+.player-card.is-mvp .player-games { color: #e2c76f; }
+.convocation-schedule { display: flex; flex-wrap: wrap; gap: 8px; }
+.convocation-schedule label { display: grid; gap: 4px; color: #969d93; font-size: 8px; }
+.convocation-schedule input, .convocation-decision select, .convocation-reason { min-width: 0; height: 30px; padding: 0 8px; border: 1px solid #3a4338; border-radius: 4px; background: #111511; color: var(--white); font: inherit; font-size: 9px; }
+.convocation-meeting { display: grid; gap: 3px; color: #929990; font-size: 9px; }
+.convocation-meeting strong { color: var(--green); font-size: 10px; }
+.convocation-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: 14px; }
+.convocation-panel { min-width: 0; }
+.convocation-list { padding: 0 14px; }
+.convocation-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(145px, .9fr); align-items: center; gap: 12px; min-height: 58px; border-bottom: 1px solid #2a302a; }
+.convocation-row:last-child { border-bottom: 0; }
+.convocation-player { display: grid; grid-template-columns: 27px minmax(0, 1fr); align-items: center; column-gap: 8px; min-width: 0; }
+.convocation-player .attendance-avatar { grid-row: span 2; }
+.convocation-player strong { overflow: hidden; color: #e0e5dc; font-size: 9px; text-overflow: ellipsis; white-space: nowrap; }
+.convocation-player small { color: #929990; font-size: 8px; }
+.convocation-decision { display: grid; grid-template-columns: minmax(0, 1fr); gap: 4px; }
+.convocation-decision select { width: 100%; }
+.convocation-status { justify-self: start; padding: 6px 8px; border: 1px solid #353d35; border-radius: 4px; color: #adb5a9; font-size: 8px; font-weight: 700; }
+.convocation-status.is-called { border-color: #334b2a; background: #273620; color: var(--green); }
+.convocation-status.is-not-called { border-color: #4c3431; background: #342522; color: var(--red); }
+.convocation-reason-text { color: #c4a9a3; font-size: 8px; }
 .player-status { position: absolute; z-index: 1; top: 15px; right: 13px; width: 6px; height: 6px; border-radius: 50%; background: var(--green); }
 .player-status.injured { background: var(--yellow); }
 .results-list { padding: 0 16px; }
@@ -257,6 +282,9 @@ h1 { margin-bottom: 4px; font-family: "Barlow Condensed", sans-serif; font-size:
 .attendance-choice.is-selected[data-status="Asiste"] { border-color: #536e3c; background: #293d22; color: var(--green); }
 .attendance-choice.is-selected[data-status="Falta"] { border-color: #64413b; background: #402a27; color: var(--red); }
 .attendance-choice.is-selected[data-status="Justificado"] { border-color: #6a5b37; background: #38352a; color: var(--yellow); }
+.attendance-confirm { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 16px; border-top: 1px solid #2a302a; }
+.attendance-feedback { color: #a9b1a5; font-size: 9px; }
+.attendance-confirm .solid-button:disabled { cursor: not-allowed; opacity: .5; }
 @keyframes reveal { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
 @media (max-width: 1050px) {
   .sidebar { width: 220px; padding-inline: 13px; }
@@ -270,16 +298,15 @@ h1 { margin-bottom: 4px; font-family: "Barlow Condensed", sans-serif; font-size:
   .standings-table th:first-child, .standings-table td:first-child { padding-left: 11px; }
 }
 @media (max-width: 760px) {
-  .sidebar { position: sticky; top: 0; width: 100%; height: 108px; padding: 12px 16px 0; border-right: 0; border-bottom: 1px solid #2b302b; background: #171b17f5; backdrop-filter: blur(12px); }
+  .sidebar { position: sticky; top: 0; width: 100%; height: calc(52px + env(safe-area-inset-top)); padding: env(safe-area-inset-top) 16px 0; border-right: 0; border-bottom: 1px solid #2b302b; background: #171b17; }
   .brand, .season-label, .sidebar-bottom { display: none; }
-  .main-nav { display: flex; gap: 3px; margin: auto -5px 0; overflow-x: auto; scrollbar-width: none; }
-  .main-nav::-webkit-scrollbar { display: none; }
-  .nav-link { flex: 0 0 auto; justify-content: center; gap: 7px; height: 45px; padding: 0 10px; font-size: 10px; }
-  .nav-link svg { width: 15px; height: 15px; }
-  .nav-link.is-active::before { top: auto; right: 10px; bottom: 0; left: 10px; width: auto; height: 2px; }
-  .nav-count { margin-left: -2px; padding: 2px 5px; font-size: 8px; }
-  .nav-dot { width: 5px; height: 5px; margin-left: -3px; }
-  .main-content { margin-left: 0; }
+  .main-nav { position: fixed; z-index: 20; right: 0; bottom: 0; left: 0; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 0; height: calc(64px + env(safe-area-inset-bottom)); margin: 0; padding: 5px 5px calc(5px + env(safe-area-inset-bottom)); overflow: visible; border-top: 1px solid #303630; background: #171b17f5; backdrop-filter: blur(16px); }
+  .nav-link { min-width: 0; height: 53px; flex-direction: column; justify-content: center; gap: 4px; padding: 2px 1px; font-size: 7.5px; line-height: 1.05; text-align: center; white-space: normal; }
+  .nav-link svg { flex: 0 0 16px; width: 16px; height: 16px; }
+  .nav-link.is-active::before { top: auto; right: 11px; bottom: 0; left: 11px; width: auto; height: 2px; }
+  .nav-count { position: absolute; top: 1px; right: 2px; margin: 0; padding: 2px 4px; font-size: 7px; }
+  .nav-dot { position: absolute; top: 4px; right: 7px; width: 5px; height: 5px; margin: 0; }
+  .main-content { margin-left: 0; padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
   .topbar { height: 52px; padding: 0 17px; }
   .mobile-brand { display: flex; align-items: center; gap: 8px; color: var(--white); }
   .mobile-brand .brand-logo { flex-basis: 23px; width: 23px; height: 30px; }
@@ -292,6 +319,7 @@ h1 { margin-bottom: 4px; font-family: "Barlow Condensed", sans-serif; font-size:
   .mode-switch svg { width: 13px; height: 13px; }
   .page-content { padding: 25px 16px 28px; }
   .page-heading { align-items: flex-start; margin-bottom: 19px; }
+  .page-heading { flex-wrap: wrap; }
   h1 { font-size: 31px; }
   .page-heading p { max-width: 250px; font-size: 10px; line-height: 1.5; }
   .heading-actions { gap: 6px; }
@@ -320,10 +348,15 @@ h1 { margin-bottom: 4px; font-family: "Barlow Condensed", sans-serif; font-size:
   .attendance-choice { min-height: 31px; padding-inline: 10px; }
   .attendance-status { justify-self: end; }
   .attendance-top, .attendance-list { padding-inline: 12px; }
+  .standings-table th:nth-child(4), .standings-table td:nth-child(4), .standings-table th:nth-child(5), .standings-table td:nth-child(5), .standings-table th:nth-child(6), .standings-table td:nth-child(6) { display: none; }
+  .standings-table { width: 100%; table-layout: fixed; white-space: normal; }
+  .standings-table th:nth-child(2), .standings-table td:nth-child(2) { width: 50%; }
+  .team-cell { white-space: normal; }
 }
 @media (max-width: 420px) {
-  .nav-link { gap: 5px; padding-inline: 8px; font-size: 9px; }
-  .nav-link svg { width: 14px; height: 14px; }
+  body { min-width: 0; }
+  .nav-link { gap: 3px; padding-inline: 1px; font-size: 7px; }
+  .nav-link svg { width: 15px; height: 15px; }
   .season-pill { max-width: 160px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .page-heading { gap: 8px; }
   .page-heading p { max-width: 205px; }
@@ -332,10 +365,16 @@ h1 { margin-bottom: 4px; font-family: "Barlow Condensed", sans-serif; font-size:
   .right-column { grid-template-columns: 1fr; }
   .right-column > .panel:first-child { grid-column: auto; }
   .fixture-card { min-height: 177px; }
-  .standings-table th:nth-child(6), .standings-table td:nth-child(6) { display: none; }
   .form-tag { width: 12px; }
   .panel-header { padding-inline: 12px; }
   .calendar-toolbar strong { min-width: 93px; font-size: 17px; }
   .calendar-weekday { font-size: 7px; }
   .editor-fields { grid-template-columns: 1fr; }
+}
+@media (max-width: 360px) {
+  .standings-table th:nth-child(8), .standings-table td:nth-child(8) { display: none; }
+  .standings-table th:nth-child(2), .standings-table td:nth-child(2) { width: 65%; }
+  .convocation-grid { grid-template-columns: 1fr; }
+  .convocation-row { grid-template-columns: minmax(0, 1fr) minmax(130px, .9fr); gap: 8px; }
+  .convocation-schedule { width: 100%; }
 }
