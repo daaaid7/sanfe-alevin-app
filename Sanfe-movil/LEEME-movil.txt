@@ -1,0 +1,15 @@
+SANFE - PAQUETE PARA MOVIL
+
+ANDROID - USO DIRECTO
+1. Descarga Sanfe-movil.zip y descomprímelo.
+2. Abre Sanfe-android.html y elige Chrome.
+Este archivo funciona sin conexión, pero no puede sincronizar datos en vivo. Para recibir cambios de la clasificación automáticamente, abre la versión publicada por HTTPS en Chrome.
+
+INSTALACION EN LA PANTALLA DE INICIO
+1. Publica la carpeta de la app en un alojamiento HTTPS, como GitHub Pages o Netlify.
+2. Abre esa dirección en Safari (iPhone) o Chrome (Android).
+3. Usa el menú del navegador para añadir la app a la pantalla de inicio.
+
+index.html, manifest.webmanifest y service-worker.js forman la versión PWA. La PWA necesita HTTPS para instalarse y ofrecer uso sin conexión.
+
+La plantilla, las convocatorias, el calendario, la galeria y la asistencia se comparten entre dispositivos cuando hay conexion. Para activarlo, actualiza y despliega `apps-script/Code.gs` siguiendo la seccion «Confirmacion de asistencia» del README e introduce la URL `/exec` cuando la app la solicite en cada dispositivo. Si se cancela, los cambios solo se guardan localmente.
