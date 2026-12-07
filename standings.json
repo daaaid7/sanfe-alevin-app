@@ -148,7 +148,7 @@
       "date": "2026-09-13",
       "home": "CLUB ATLETICO ARJONILLA",
       "away": "SAN FELIPE U.D. C.D. \"B\"",
-      "homeScore": 1,
+      "homeScore": 10,
       "awayScore": 0
     },
     {
@@ -220,7 +220,7 @@
       "date": "2026-09-20",
       "home": "URGAVONA C.F.",
       "away": "CLUB DEPORTIVO ATLÉTICO BAILÉN 1808",
-      "homeScore": 10,
+      "homeScore": 0,
       "awayScore": 2
     },
     {
@@ -244,7 +244,7 @@
       "date": "2026-09-27",
       "home": "CLUB ATLETICO ARJONILLA",
       "away": "ATLETICO JAEN F.C.",
-      "homeScore": 1,
+      "homeScore": 11,
       "awayScore": 1
     },
     {
@@ -332,7 +332,7 @@
       "date": "2026-10-18",
       "home": "C.D. UTICA",
       "away": "CLUB DEPORTIVO ATLÉTICO BAILÉN 1808",
-      "homeScore": 13,
+      "homeScore": 31,
       "awayScore": 3
     },
     {
@@ -364,7 +364,7 @@
       "date": "2026-10-18",
       "home": "VILLARGORDO C.F.",
       "away": "ATLETICO JAEN F.C.",
-      "homeScore": 13,
+      "homeScore": 1,
       "awayScore": 4
     },
     {
@@ -389,7 +389,7 @@
       "home": "ATLETICO JAEN F.C.",
       "away": "URGAVONA C.F.",
       "homeScore": 5,
-      "awayScore": 0
+      "awayScore": 10
     },
     {
       "round": 6,
@@ -485,7 +485,7 @@
       "home": "CLUB DEPORTIVO COLEGIO ALTOCASTILLO",
       "away": "VILLARGORDO C.F.",
       "homeScore": 3,
-      "awayScore": 0
+      "awayScore": 1
     },
     {
       "round": 8,
@@ -532,7 +532,7 @@
       "date": "2026-11-15",
       "home": "C.D. UTICA",
       "away": "ATLETICO JAEN F.C.",
-      "homeScore": 1,
+      "homeScore": 2,
       "awayScore": 2
     },
     {
@@ -548,7 +548,7 @@
       "date": "2026-11-15",
       "home": "URGAVONA C.F.",
       "away": "CLUB DEPORTIVO COLEGIO ALTOCASTILLO",
-      "homeScore": 11,
+      "homeScore": 1,
       "awayScore": 4
     },
     {
@@ -620,7 +620,7 @@
       "date": "2026-11-29",
       "home": "CLUB DEPORTIVO JAEN 2021 \"B\"",
       "away": "ATLETICO JAEN F.C.",
-      "homeScore": 21,
+      "homeScore": 12,
       "awayScore": 3
     },
     {
