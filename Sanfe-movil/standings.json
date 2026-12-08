@@ -220,7 +220,7 @@
       "date": "2026-09-20",
       "home": "URGAVONA C.F.",
       "away": "CLUB DEPORTIVO ATLÉTICO BAILÉN 1808",
-      "homeScore": 0,
+      "homeScore": 10,
       "awayScore": 2
     },
     {
@@ -244,7 +244,7 @@
       "date": "2026-09-27",
       "home": "CLUB ATLETICO ARJONILLA",
       "away": "ATLETICO JAEN F.C.",
-      "homeScore": 11,
+      "homeScore": 1,
       "awayScore": 1
     },
     {
@@ -300,7 +300,7 @@
       "date": "2026-10-04",
       "home": "C.D. ATLETICO MENGIBAR",
       "away": "CLUB DEPORTIVO ATLÉTICO BAILÉN 1808",
-      "homeScore": 10,
+      "homeScore": 1,
       "awayScore": 2
     },
     {
@@ -364,7 +364,7 @@
       "date": "2026-10-18",
       "home": "VILLARGORDO C.F.",
       "away": "ATLETICO JAEN F.C.",
-      "homeScore": 1,
+      "homeScore": 13,
       "awayScore": 4
     },
     {
@@ -485,7 +485,7 @@
       "home": "CLUB DEPORTIVO COLEGIO ALTOCASTILLO",
       "away": "VILLARGORDO C.F.",
       "homeScore": 3,
-      "awayScore": 1
+      "awayScore": 10
     },
     {
       "round": 8,
@@ -532,7 +532,7 @@
       "date": "2026-11-15",
       "home": "C.D. UTICA",
       "away": "ATLETICO JAEN F.C.",
-      "homeScore": 2,
+      "homeScore": 12,
       "awayScore": 2
     },
     {
@@ -548,7 +548,7 @@
       "date": "2026-11-15",
       "home": "URGAVONA C.F.",
       "away": "CLUB DEPORTIVO COLEGIO ALTOCASTILLO",
-      "homeScore": 1,
+      "homeScore": 11,
       "awayScore": 4
     },
     {
@@ -666,18 +666,6 @@
     {
       "round": 12,
       "date": "2026-12-13",
-      "home": "ATLETICO JAEN F.C.",
-      "away": "SAN FELIPE U.D. C.D. \"B\""
-    },
-    {
-      "round": 12,
-      "date": "2026-12-13",
-      "home": "C.D. JABALQUINTO",
-      "away": "CLUB DEPORTIVO JAEN 2021 \"B\""
-    },
-    {
-      "round": 12,
-      "date": "2026-12-13",
       "home": "CLUB ATLETICO ARJONILLA",
       "away": "CLUB DEPORTIVO ATLÉTICO BAILÉN 1808"
     },
@@ -692,6 +680,18 @@
       "date": "2026-12-13",
       "home": "VILLARGORDO C.F.",
       "away": "C.D. ATLETICO MENGIBAR"
+    },
+    {
+      "round": 12,
+      "date": "2026-12-13",
+      "home": "ATLETICO JAEN F.C.",
+      "away": "SAN FELIPE U.D. C.D. \"B\""
+    },
+    {
+      "round": 12,
+      "date": "2026-12-13",
+      "home": "C.D. JABALQUINTO",
+      "away": "CLUB DEPORTIVO JAEN 2021 \"B\""
     },
     {
       "round": 12,
