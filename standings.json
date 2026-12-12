@@ -1,19 +1,39 @@
 {
   "sourceUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=48466321&codcompeticion=48466316",
-  "round": 11,
+  "round": 12,
   "teams": [
     {
       "name": "CLUB ATLETICO ARJONILLA",
-      "played": 10,
-      "won": 9,
+      "played": 11,
+      "won": 10,
       "drawn": 1,
       "lost": 0,
+      "points": 31,
+      "form": "GGGEG",
+      "sanfe": false
+    },
+    {
+      "name": "URGAVONA C.F.",
+      "played": 11,
+      "won": 9,
+      "drawn": 1,
+      "lost": 1,
       "points": 28,
-      "form": "GGGGE",
+      "form": "GPGGG",
       "sanfe": false
     },
     {
       "name": "ASOC.DVA. LOPERA",
+      "played": 12,
+      "won": 9,
+      "drawn": 0,
+      "lost": 3,
+      "points": 27,
+      "form": "GPGGP",
+      "sanfe": false
+    },
+    {
+      "name": "C.D. ATLETICO MENGIBAR",
       "played": 11,
       "won": 9,
       "drawn": 0,
@@ -23,43 +43,23 @@
       "sanfe": false
     },
     {
-      "name": "URGAVONA C.F.",
-      "played": 10,
-      "won": 8,
-      "drawn": 1,
-      "lost": 1,
-      "points": 25,
-      "form": "GGPGG",
-      "sanfe": false
-    },
-    {
-      "name": "C.D. ATLETICO MENGIBAR",
-      "played": 10,
-      "won": 8,
-      "drawn": 0,
-      "lost": 2,
-      "points": 24,
-      "form": "GGGPG",
-      "sanfe": false
-    },
-    {
       "name": "C.D. UTICA",
-      "played": 10,
-      "won": 7,
+      "played": 11,
+      "won": 8,
       "drawn": 2,
       "lost": 1,
-      "points": 23,
-      "form": "GGGGE",
+      "points": 26,
+      "form": "GGGEG",
       "sanfe": false
     },
     {
       "name": "VILLARGORDO C.F.",
-      "played": 10,
+      "played": 11,
       "won": 6,
       "drawn": 1,
-      "lost": 3,
+      "lost": 4,
       "points": 19,
-      "form": "GPGPP",
+      "form": "PGPPP",
       "sanfe": false
     },
     {
@@ -74,22 +74,22 @@
     },
     {
       "name": "CLUB DEPORTIVO COLEGIO ALTOCASTILLO",
-      "played": 10,
+      "played": 11,
       "won": 3,
       "drawn": 0,
-      "lost": 7,
+      "lost": 8,
       "points": 9,
       "form": "PPPPP",
       "sanfe": false
     },
     {
       "name": "CLUB DEPORTIVO ATLÉTICO BAILÉN 1808",
-      "played": 10,
+      "played": 11,
       "won": 2,
       "drawn": 1,
-      "lost": 7,
+      "lost": 8,
       "points": 7,
-      "form": "GEPPG",
+      "form": "EPPGP",
       "sanfe": false
     },
     {
@@ -114,23 +114,23 @@
     },
     {
       "name": "SAN FELIPE U.D. C.D. \"B\"",
-      "played": 10,
+      "played": 11,
       "won": 1,
-      "drawn": 2,
+      "drawn": 3,
       "lost": 7,
-      "points": 5,
-      "form": "PPEPP",
+      "points": 6,
+      "form": "PEPPE",
       "sanfe": true,
       "short": "SF"
     },
     {
       "name": "ATLETICO JAEN F.C.",
-      "played": 10,
+      "played": 11,
       "won": 1,
-      "drawn": 0,
+      "drawn": 1,
       "lost": 9,
-      "points": 3,
-      "form": "PPPGP",
+      "points": 4,
+      "form": "PPGPE",
       "sanfe": false
     }
   ],
@@ -309,7 +309,7 @@
       "home": "ATLETICO JAEN F.C.",
       "away": "CLUB DEPORTIVO COLEGIO ALTOCASTILLO",
       "homeScore": 2,
-      "awayScore": 12
+      "awayScore": 2
     },
     {
       "round": 4,
@@ -332,7 +332,7 @@
       "date": "2026-10-18",
       "home": "C.D. UTICA",
       "away": "CLUB DEPORTIVO ATLÉTICO BAILÉN 1808",
-      "homeScore": 31,
+      "homeScore": 13,
       "awayScore": 3
     },
     {
@@ -356,7 +356,7 @@
       "date": "2026-10-18",
       "home": "ASOC.DVA. LOPERA",
       "away": "SAN FELIPE U.D. C.D. \"B\"",
-      "homeScore": 10,
+      "homeScore": 1,
       "awayScore": 0
     },
     {
@@ -389,7 +389,7 @@
       "home": "ATLETICO JAEN F.C.",
       "away": "URGAVONA C.F.",
       "homeScore": 5,
-      "awayScore": 10
+      "awayScore": 0
     },
     {
       "round": 6,
@@ -485,7 +485,7 @@
       "home": "CLUB DEPORTIVO COLEGIO ALTOCASTILLO",
       "away": "VILLARGORDO C.F.",
       "homeScore": 3,
-      "awayScore": 10
+      "awayScore": 1
     },
     {
       "round": 8,
@@ -500,7 +500,7 @@
       "date": "2026-11-08",
       "home": "C.D. ATLETICO MENGIBAR",
       "away": "ATLETICO JAEN F.C.",
-      "homeScore": 1,
+      "homeScore": 11,
       "awayScore": 3
     },
     {
@@ -532,7 +532,7 @@
       "date": "2026-11-15",
       "home": "C.D. UTICA",
       "away": "ATLETICO JAEN F.C.",
-      "homeScore": 12,
+      "homeScore": 1,
       "awayScore": 2
     },
     {
@@ -620,7 +620,7 @@
       "date": "2026-11-29",
       "home": "CLUB DEPORTIVO JAEN 2021 \"B\"",
       "away": "ATLETICO JAEN F.C.",
-      "homeScore": 12,
+      "homeScore": 1,
       "awayScore": 3
     },
     {
@@ -667,37 +667,47 @@
       "round": 12,
       "date": "2026-12-13",
       "home": "CLUB ATLETICO ARJONILLA",
-      "away": "CLUB DEPORTIVO ATLÉTICO BAILÉN 1808"
+      "away": "CLUB DEPORTIVO ATLÉTICO BAILÉN 1808",
+      "homeScore": 12,
+      "awayScore": 2
     },
     {
       "round": 12,
       "date": "2026-12-13",
       "home": "CLUB DEPORTIVO COLEGIO ALTOCASTILLO",
-      "away": "C.D. UTICA"
+      "away": "C.D. UTICA",
+      "homeScore": 4,
+      "awayScore": 1
     },
     {
       "round": 12,
       "date": "2026-12-13",
       "home": "VILLARGORDO C.F.",
-      "away": "C.D. ATLETICO MENGIBAR"
+      "away": "C.D. ATLETICO MENGIBAR",
+      "homeScore": 2,
+      "awayScore": 4
+    },
+    {
+      "round": 12,
+      "date": "2026-12-13",
+      "home": "URGAVONA C.F.",
+      "away": "ASOC.DVA. LOPERA",
+      "homeScore": 3,
+      "awayScore": 2
     },
     {
       "round": 12,
       "date": "2026-12-13",
       "home": "ATLETICO JAEN F.C.",
-      "away": "SAN FELIPE U.D. C.D. \"B\""
+      "away": "SAN FELIPE U.D. C.D. \"B\"",
+      "homeScore": 1,
+      "awayScore": 1
     },
     {
       "round": 12,
       "date": "2026-12-13",
       "home": "C.D. JABALQUINTO",
       "away": "CLUB DEPORTIVO JAEN 2021 \"B\""
-    },
-    {
-      "round": 12,
-      "date": "2026-12-13",
-      "home": "URGAVONA C.F.",
-      "away": "ASOC.DVA. LOPERA"
     },
     {
       "round": 13,
