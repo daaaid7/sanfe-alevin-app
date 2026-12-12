@@ -83,6 +83,16 @@
       "sanfe": false
     },
     {
+      "name": "C.D. JABALQUINTO",
+      "played": 11,
+      "won": 3,
+      "drawn": 0,
+      "lost": 8,
+      "points": 9,
+      "form": "PPPPG",
+      "sanfe": false
+    },
+    {
       "name": "CLUB DEPORTIVO ATLÉTICO BAILÉN 1808",
       "played": 11,
       "won": 2,
@@ -94,22 +104,12 @@
     },
     {
       "name": "CLUB DEPORTIVO JAEN 2021 \"B\"",
-      "played": 10,
+      "played": 11,
       "won": 2,
       "drawn": 1,
-      "lost": 7,
-      "points": 7,
-      "form": "PPGEG",
-      "sanfe": false
-    },
-    {
-      "name": "C.D. JABALQUINTO",
-      "played": 10,
-      "won": 2,
-      "drawn": 0,
       "lost": 8,
-      "points": 6,
-      "form": "PPPPP",
+      "points": 7,
+      "form": "PGEGP",
       "sanfe": false
     },
     {
