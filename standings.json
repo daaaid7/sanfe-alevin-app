@@ -172,7 +172,7 @@
       "date": "2026-09-13",
       "home": "VILLARGORDO C.F.",
       "away": "CLUB DEPORTIVO ATLÉTICO BAILÉN 1808",
-      "homeScore": 1,
+      "homeScore": 0,
       "awayScore": 3
     },
     {
@@ -300,7 +300,7 @@
       "date": "2026-10-04",
       "home": "C.D. ATLETICO MENGIBAR",
       "away": "CLUB DEPORTIVO ATLÉTICO BAILÉN 1808",
-      "homeScore": 10,
+      "homeScore": 0,
       "awayScore": 2
     },
     {
@@ -364,7 +364,7 @@
       "date": "2026-10-18",
       "home": "VILLARGORDO C.F.",
       "away": "ATLETICO JAEN F.C.",
-      "homeScore": 13,
+      "homeScore": 31,
       "awayScore": 4
     },
     {
@@ -405,7 +405,7 @@
       "home": "CLUB DEPORTIVO JAEN 2021 \"B\"",
       "away": "C.D. UTICA",
       "homeScore": 6,
-      "awayScore": 10
+      "awayScore": 0
     },
     {
       "round": 6,
@@ -485,7 +485,7 @@
       "home": "CLUB DEPORTIVO COLEGIO ALTOCASTILLO",
       "away": "VILLARGORDO C.F.",
       "homeScore": 3,
-      "awayScore": 0
+      "awayScore": 1
     },
     {
       "round": 8,
@@ -620,7 +620,7 @@
       "date": "2026-11-29",
       "home": "CLUB DEPORTIVO JAEN 2021 \"B\"",
       "away": "ATLETICO JAEN F.C.",
-      "homeScore": 12,
+      "homeScore": 1,
       "awayScore": 3
     },
     {
@@ -732,12 +732,6 @@
     {
       "round": 13,
       "date": "2026-12-20",
-      "home": "CLUB DEPORTIVO ATLÉTICO BAILÉN 1808",
-      "away": "CLUB DEPORTIVO COLEGIO ALTOCASTILLO"
-    },
-    {
-      "round": 13,
-      "date": "2026-12-20",
       "home": "C.D. UTICA",
       "away": "VILLARGORDO C.F."
     },
@@ -746,6 +740,12 @@
       "date": "2026-12-20",
       "home": "RECREATIVO DE BAILEN C.F. \"B\"",
       "away": "ATLETICO JAEN F.C."
+    },
+    {
+      "round": 13,
+      "date": "2026-12-20",
+      "home": "CLUB DEPORTIVO ATLÉTICO BAILÉN 1808",
+      "away": "CLUB DEPORTIVO COLEGIO ALTOCASTILLO"
     },
     {
       "round": 14,
