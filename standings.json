@@ -1,25 +1,25 @@
 {
   "sourceUrl": "https://www.rfaf.es/pnfg/NPcd/NFG_VisClasificacion?cod_primaria=1000120&codgrupo=48466321&codcompeticion=48466316",
-  "round": 12,
+  "round": 13,
   "teams": [
     {
       "name": "CLUB ATLETICO ARJONILLA",
-      "played": 11,
-      "won": 10,
+      "played": 12,
+      "won": 11,
       "drawn": 1,
       "lost": 0,
-      "points": 31,
-      "form": "GGGEG",
+      "points": 34,
+      "form": "GGEGG",
       "sanfe": false
     },
     {
       "name": "URGAVONA C.F.",
-      "played": 11,
-      "won": 9,
+      "played": 12,
+      "won": 10,
       "drawn": 1,
       "lost": 1,
-      "points": 28,
-      "form": "GPGGG",
+      "points": 31,
+      "form": "PGGGG",
       "sanfe": false
     },
     {
@@ -34,12 +34,12 @@
     },
     {
       "name": "C.D. ATLETICO MENGIBAR",
-      "played": 11,
+      "played": 12,
       "won": 9,
       "drawn": 0,
-      "lost": 2,
+      "lost": 3,
       "points": 27,
-      "form": "GGPGG",
+      "form": "GPGGP",
       "sanfe": false
     },
     {
@@ -64,12 +64,22 @@
     },
     {
       "name": "RECREATIVO DE BAILEN C.F. \"B\"",
-      "played": 11,
-      "won": 3,
+      "played": 12,
+      "won": 4,
       "drawn": 1,
       "lost": 7,
-      "points": 10,
-      "form": "PPGEG",
+      "points": 13,
+      "form": "PGEGG",
+      "sanfe": false
+    },
+    {
+      "name": "C.D. JABALQUINTO",
+      "played": 12,
+      "won": 4,
+      "drawn": 0,
+      "lost": 8,
+      "points": 12,
+      "form": "PPPGG",
       "sanfe": false
     },
     {
@@ -80,16 +90,6 @@
       "lost": 8,
       "points": 9,
       "form": "PPPPP",
-      "sanfe": false
-    },
-    {
-      "name": "C.D. JABALQUINTO",
-      "played": 11,
-      "won": 3,
-      "drawn": 0,
-      "lost": 8,
-      "points": 9,
-      "form": "PPPPG",
       "sanfe": false
     },
     {
@@ -104,33 +104,33 @@
     },
     {
       "name": "CLUB DEPORTIVO JAEN 2021 \"B\"",
-      "played": 11,
+      "played": 12,
       "won": 2,
       "drawn": 1,
-      "lost": 8,
+      "lost": 9,
       "points": 7,
-      "form": "PGEGP",
+      "form": "GEGPP",
       "sanfe": false
     },
     {
       "name": "SAN FELIPE U.D. C.D. \"B\"",
-      "played": 11,
+      "played": 12,
       "won": 1,
       "drawn": 3,
-      "lost": 7,
+      "lost": 8,
       "points": 6,
-      "form": "PEPPE",
+      "form": "EPPEP",
       "sanfe": true,
       "short": "SF"
     },
     {
       "name": "ATLETICO JAEN F.C.",
-      "played": 11,
+      "played": 12,
       "won": 1,
       "drawn": 1,
-      "lost": 9,
+      "lost": 10,
       "points": 4,
-      "form": "PPGPE",
+      "form": "PGPEP",
       "sanfe": false
     }
   ],
@@ -172,7 +172,7 @@
       "date": "2026-09-13",
       "home": "VILLARGORDO C.F.",
       "away": "CLUB DEPORTIVO ATLÉTICO BAILÉN 1808",
-      "homeScore": 10,
+      "homeScore": 1,
       "awayScore": 3
     },
     {
@@ -220,7 +220,7 @@
       "date": "2026-09-20",
       "home": "URGAVONA C.F.",
       "away": "CLUB DEPORTIVO ATLÉTICO BAILÉN 1808",
-      "homeScore": 0,
+      "homeScore": 10,
       "awayScore": 2
     },
     {
@@ -244,7 +244,7 @@
       "date": "2026-09-27",
       "home": "CLUB ATLETICO ARJONILLA",
       "away": "ATLETICO JAEN F.C.",
-      "homeScore": 11,
+      "homeScore": 1,
       "awayScore": 1
     },
     {
@@ -389,7 +389,7 @@
       "home": "ATLETICO JAEN F.C.",
       "away": "URGAVONA C.F.",
       "homeScore": 5,
-      "awayScore": 0
+      "awayScore": 10
     },
     {
       "round": 6,
@@ -485,7 +485,7 @@
       "home": "CLUB DEPORTIVO COLEGIO ALTOCASTILLO",
       "away": "VILLARGORDO C.F.",
       "homeScore": 3,
-      "awayScore": 10
+      "awayScore": 0
     },
     {
       "round": 8,
@@ -500,7 +500,7 @@
       "date": "2026-11-08",
       "home": "C.D. ATLETICO MENGIBAR",
       "away": "ATLETICO JAEN F.C.",
-      "homeScore": 11,
+      "homeScore": 1,
       "awayScore": 3
     },
     {
@@ -548,7 +548,7 @@
       "date": "2026-11-15",
       "home": "URGAVONA C.F.",
       "away": "CLUB DEPORTIVO COLEGIO ALTOCASTILLO",
-      "homeScore": 11,
+      "homeScore": 1,
       "awayScore": 4
     },
     {
@@ -620,7 +620,7 @@
       "date": "2026-11-29",
       "home": "CLUB DEPORTIVO JAEN 2021 \"B\"",
       "away": "ATLETICO JAEN F.C.",
-      "homeScore": 2,
+      "homeScore": 12,
       "awayScore": 3
     },
     {
@@ -677,7 +677,7 @@
       "home": "CLUB DEPORTIVO COLEGIO ALTOCASTILLO",
       "away": "C.D. UTICA",
       "homeScore": 4,
-      "awayScore": 1
+      "awayScore": 11
     },
     {
       "round": 12,
@@ -715,37 +715,45 @@
       "round": 13,
       "date": "2026-12-20",
       "home": "CLUB DEPORTIVO JAEN 2021 \"B\"",
-      "away": "CLUB ATLETICO ARJONILLA"
+      "away": "CLUB ATLETICO ARJONILLA",
+      "homeScore": 1,
+      "awayScore": 5
     },
     {
       "round": 13,
       "date": "2026-12-20",
       "home": "C.D. ATLETICO MENGIBAR",
-      "away": "URGAVONA C.F."
+      "away": "URGAVONA C.F.",
+      "homeScore": 1,
+      "awayScore": 3
     },
     {
       "round": 13,
       "date": "2026-12-20",
       "home": "SAN FELIPE U.D. C.D. \"B\"",
-      "away": "C.D. JABALQUINTO"
-    },
-    {
-      "round": 13,
-      "date": "2026-12-20",
-      "home": "C.D. UTICA",
-      "away": "VILLARGORDO C.F."
+      "away": "C.D. JABALQUINTO",
+      "homeScore": 2,
+      "awayScore": 3
     },
     {
       "round": 13,
       "date": "2026-12-20",
       "home": "RECREATIVO DE BAILEN C.F. \"B\"",
-      "away": "ATLETICO JAEN F.C."
+      "away": "ATLETICO JAEN F.C.",
+      "homeScore": 8,
+      "awayScore": 4
     },
     {
       "round": 13,
       "date": "2026-12-20",
       "home": "CLUB DEPORTIVO ATLÉTICO BAILÉN 1808",
       "away": "CLUB DEPORTIVO COLEGIO ALTOCASTILLO"
+    },
+    {
+      "round": 13,
+      "date": "2026-12-20",
+      "home": "C.D. UTICA",
+      "away": "VILLARGORDO C.F."
     },
     {
       "round": 14,
