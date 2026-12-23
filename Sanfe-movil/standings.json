@@ -148,7 +148,7 @@
       "date": "2026-09-13",
       "home": "CLUB ATLETICO ARJONILLA",
       "away": "SAN FELIPE U.D. C.D. \"B\"",
-      "homeScore": 10,
+      "homeScore": 1,
       "awayScore": 0
     },
     {
@@ -220,7 +220,7 @@
       "date": "2026-09-20",
       "home": "URGAVONA C.F.",
       "away": "CLUB DEPORTIVO ATLÉTICO BAILÉN 1808",
-      "homeScore": 10,
+      "homeScore": 1,
       "awayScore": 2
     },
     {
@@ -244,7 +244,7 @@
       "date": "2026-09-27",
       "home": "CLUB ATLETICO ARJONILLA",
       "away": "ATLETICO JAEN F.C.",
-      "homeScore": 1,
+      "homeScore": 11,
       "awayScore": 1
     },
     {
@@ -300,7 +300,7 @@
       "date": "2026-10-04",
       "home": "C.D. ATLETICO MENGIBAR",
       "away": "CLUB DEPORTIVO ATLÉTICO BAILÉN 1808",
-      "homeScore": 0,
+      "homeScore": 10,
       "awayScore": 2
     },
     {
@@ -309,7 +309,7 @@
       "home": "ATLETICO JAEN F.C.",
       "away": "CLUB DEPORTIVO COLEGIO ALTOCASTILLO",
       "homeScore": 2,
-      "awayScore": 2
+      "awayScore": 12
     },
     {
       "round": 4,
@@ -332,7 +332,7 @@
       "date": "2026-10-18",
       "home": "C.D. UTICA",
       "away": "CLUB DEPORTIVO ATLÉTICO BAILÉN 1808",
-      "homeScore": 1,
+      "homeScore": 3,
       "awayScore": 3
     },
     {
@@ -356,7 +356,7 @@
       "date": "2026-10-18",
       "home": "ASOC.DVA. LOPERA",
       "away": "SAN FELIPE U.D. C.D. \"B\"",
-      "homeScore": 10,
+      "homeScore": 1,
       "awayScore": 0
     },
     {
@@ -405,7 +405,7 @@
       "home": "CLUB DEPORTIVO JAEN 2021 \"B\"",
       "away": "C.D. UTICA",
       "homeScore": 6,
-      "awayScore": 10
+      "awayScore": 1
     },
     {
       "round": 6,
@@ -500,7 +500,7 @@
       "date": "2026-11-08",
       "home": "C.D. ATLETICO MENGIBAR",
       "away": "ATLETICO JAEN F.C.",
-      "homeScore": 1,
+      "homeScore": 11,
       "awayScore": 3
     },
     {
@@ -532,7 +532,7 @@
       "date": "2026-11-15",
       "home": "C.D. UTICA",
       "away": "ATLETICO JAEN F.C.",
-      "homeScore": 1,
+      "homeScore": 12,
       "awayScore": 2
     },
     {
@@ -620,7 +620,7 @@
       "date": "2026-11-29",
       "home": "CLUB DEPORTIVO JAEN 2021 \"B\"",
       "away": "ATLETICO JAEN F.C.",
-      "homeScore": 12,
+      "homeScore": 2,
       "awayScore": 3
     },
     {
@@ -677,7 +677,7 @@
       "home": "CLUB DEPORTIVO COLEGIO ALTOCASTILLO",
       "away": "C.D. UTICA",
       "homeScore": 4,
-      "awayScore": 11
+      "awayScore": 1
     },
     {
       "round": 12,
